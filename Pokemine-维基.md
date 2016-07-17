@@ -12,25 +12,25 @@
 >   * 访问https://github.com/thelostthing/Pokemine/issues/1 申请view权限
 >     * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina view
 >     * 担心隐私? 可以注册个新的Google帐号
->   * 手机安装并打开 GooleMaps, 切换至申请权限的帐号
+>   * 手机安装并打开 GoogleMaps, 切换至申请权限的帐号
 >   * 打开 Your Places 功能, 选择 Maps 标签, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图, 选择即可
 
-Q:
-我发现了地图上没有的 补给站/道馆, 怎样添加到地图上, 让大家都能看到 (我想修改地图上的某个点/我想删除地图上多余的点)
+<br>
 
-A:
+### Q: 我发现了地图上没有的 补给站/道馆, 怎样添加到地图上, 让大家都能看到 (我想修改地图上的某个点/我想删除地图上多余的点)
 
-Q:
-我想申请添加某个区域
+### A:
+> 
 
-A:
-https://github.com/thelostthing/Pokemine/issues/2
+<br>
 
+### Q: 我想申请添加某个区域
 
-Q:
-我想贡献某个区域的基础地图
+### A:
+> https://github.com/thelostthing/Pokemine/issues/2
 
-A:
-***
+<br>
 
-***
+### Q: 我想贡献某个区域的基础地图
+
+### A:
