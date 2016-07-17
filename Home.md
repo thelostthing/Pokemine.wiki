@@ -1,4 +1,5 @@
-# Welcome to the Pokemine wiki!
+## Welcome to the Pokemine wiki!
 
-* English
-* 中文
+Language
+> * **English**
+> * **中文**
