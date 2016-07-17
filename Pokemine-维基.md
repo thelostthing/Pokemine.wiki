@@ -4,7 +4,7 @@
 ### Q: 快! 告诉我怎么用, 找不到小精灵我要死了... 没有精灵球我要... 找不到道馆...
 
 ### A:
-> * 只是看看网页版(需大量流量,移动设备慎用)
+> * 只是看看网页版 (需大量流量, 移动设备慎用)
 >   * 从 [map](https://github.com/thelostthing/Pokemine/tree/master/map) 找到您想查看的区域
 >   * 在浏览器打开 README.md 提供的链接即可
 >
@@ -20,7 +20,18 @@
 ### Q: 我发现了地图上没有的 补给站/道馆, 怎样添加到地图上, 让大家都能看到 (我想修改地图上的某个点/我想删除地图上多余的点)
 
 ### A:
-> 
+> * 访问https://github.com/thelostthing/Pokemine/issues/1 申请edit权限
+>   * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina edit
+>   * 担心隐私? 可以注册个新的Google帐号
+> * 手机安装并打开 Google My Maps, 切换至申请权限的帐号
+> * 打开 Shared with me 功能, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图
+> * 阅读https://support.google.com/mymaps/answer/6344055?hl=zh-Hans 了解如何使用 Google My Maps
+>   * 添加新点时, 只需填写名字(name)并选择正确的图层(Layer)
+>     * 道馆选择 Gyms@.. 图层
+>     * 补给站选择 Pokestops@.. 图层
+>       * 如果发现多个 Pokestops@.. 图层, 没关系, 返回主界面, 点击底部, 一个个单选图层, 确定要添加的补给站位置的所属图层, 重新添加补给站, 选择那个图层
+>         * 这是由于https://support.google.com/mymaps/answer/3370982?hl=zh-Hans 如果某个区域补给站数量超出限制, 则需要按子区域来划分图层
+>   * 请勿随意修改地图的其他信息, 比如 删除 地图/图层, 修改 地图/图层 名字信息, 等等.
 
 <br>
 
@@ -28,6 +39,18 @@
 
 ### A:
 > https://github.com/thelostthing/Pokemine/issues/2
+
+<br>
+
+### Q: 拿到某个区域地图的edit权限后, 我可以把地图分享给其他玩家吗
+
+### A:
+> 当然可以!
+> * 浏览器打开https://www.google.com/maps/d/ 使用申请权限的帐号登录
+> * 在 SHARED 标签下找到并打开地图
+> * 选择左侧图层上方的Share, 在 Sharing Settings 对话框下半部分, 输入Gmail, 选择view或edit权限, 点击Send即可
+>   * Sharing Settings 对话框里的其他配置默认即可, **请勿随意改动**
+>   * **一般授予view权限即可**, 要想授予edit权限, 保证对方**可信且有edit需求**
 
 <br>
 
