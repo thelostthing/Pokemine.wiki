@@ -1,3 +1,4 @@
-Welcome to the Pokemine wiki!
-欢迎访问Pokemine维基!
+# Welcome to the Pokemine wiki!
 
+* English
+* 中文
