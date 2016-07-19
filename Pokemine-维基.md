@@ -57,3 +57,10 @@
 ### Q: 我想贡献某个区域的基础地图
 
 ### A:
+> 感谢您! 下面的步骤将给您详细的指引, 一步步给众多Pokemon训练师们带来光明.
+> 主要步骤: 获取区域内所有 ingress portal 数据; 清洗, 格式化, 分割 数据; 导入 Google My Maps; 分享至 Pokemine项目.
+> * [下载](http://www.coolapk.com/apk/com.hydjan.portalsmap)并安装Android应用 Portal Map
+> * 打开 Portal Map, 设置界面 Sign In Ingress, 使用Ingress帐号登录
+>   * 如果制作的地图区域位于中国大陆, 设置界面勾选 Fix Map Drift (China)
+> * 在 Portal Map 主界面, 移动到要制作的地图区域, 刷新获得当前区域所有portal数据
+>   * 建议一次只刷新一块小区域
