@@ -57,10 +57,14 @@
 ### Q: 我想贡献某个区域的基础地图
 
 ### A:
-> 感谢您! 下面的步骤将给您详细的指引, 一步步给众多Pokemon训练师们带来光明.
-> 主要步骤: 获取区域内所有 ingress portal 数据; 清洗, 格式化, 分割 数据; 导入 Google My Maps; 分享至 Pokemine项目.
-> * [下载](http://www.coolapk.com/apk/com.hydjan.portalsmap)并安装Android应用 Portal Map
+> **感谢您!** 下面的步骤将给您详细的指引, 一步步给众多Pokemon训练师们带来光明.
+
+> 主要步骤:  ① 获取区域内所有 ingress portal 数据; ② 清理, 格式化, 分割 数据; ③ 导入 Google My Maps; ④ 分享至 Pokemine项目.
+> * 下载([地址1](http://blog.hydjan.com/portalsmap) [地址2](http://www.coolapk.com/apk/com.hydjan.portalsmap))并安装Android应用 Portal Map
 > * 打开 Portal Map, 设置界面 Sign In Ingress, 使用Ingress帐号登录
+>   * **注意!** 使用此类应用违反 [ingress ToS](https://www.ingress.com/terms), 建议Ingress玩家注册个新帐号
+>     * 太懒不想注册新帐号, 会被ban吗? 正常使用不会 [参考1](https://www.reddit.com/r/Ingress/comments/4mktz7/can_you_be_banned_for_using_iitc) [参考2](http://iitc.jonatkins.com/?page=faq#ban)
+>     * 持有多个帐号同样违反 ingress Tos, 建议新帐号选择同一个阵营 且 仅用于获取portal数据
 >   * 如果制作的地图区域位于中国大陆, 设置界面勾选 Fix Map Drift (China)
 > * 在 Portal Map 主界面, 移动到要制作的地图区域, 刷新获得当前区域所有portal数据
->   * 建议一次只刷新一块小区域
+>   * 刷新太慢? 建议一次只刷新一小块区域
