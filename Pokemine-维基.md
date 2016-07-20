@@ -60,6 +60,9 @@
 > **感谢您!** 下面的步骤将给您详细的指引, 一步步给众多Pokemon训练师们带来光明.
 
 > 主要步骤:  ① 获取区域内所有 ingress portal 数据; ② 清理, 格式化, 分割 数据; ③ 导入 Google My Maps; ④ 分享至 Pokemine项目.
+
+> 为什么要获取ingress的portal数据? Pokemon GO 的补给站和道馆直接来自ingress的portal, 哪些portal变成道馆得由各地玩家手动添加至Pokemine [参考](https://www.reddit.com/r/pokemongo/comments/4rm9rt)
+>
 > * 下载([地址1](http://blog.hydjan.com/portalsmap) [地址2](http://www.coolapk.com/apk/com.hydjan.portalsmap))并安装Android应用 Portal Map
 > * 打开 Portal Map, 设置界面 Sign In Ingress, 使用Ingress帐号登录
 >   * **注意!** 使用此类应用违反 [ingress ToS](https://www.ingress.com/terms), 建议Ingress玩家注册个新帐号
@@ -75,12 +78,13 @@
 > * 使用常用办公软件打开 table_ingress_original.csv
 >   * 电脑没有合适的csv处理软件? 推荐使用 [LibreOffice](https://www.libreoffice.org/download/libreoffice-fresh)
 > * 对 table_ingress_original.csv 的 Latitude列 和 Longitude列 分别排序, 行首或行末的数据即为区域边缘的点, 在 Portal Map 主界面搜索 name列 确定位置, 删除区域外的数据, 最后另存为 table_ingress_pure.csv
->   * 区域形状复杂? 边界看得眼花? 可以使用 [反向地理编码服务](https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E7%BC%96%E7%A0%81#.E5.8F.8D.E5.90.91.E5.9C.B0.E7.90.86.E7.BC.96.E7.A0.81.E6.9C.8D.E5.8A.A1) 推荐 https://www.doogal.co.uk/BatchReverseGeocoding.php
->     * Batch reverse geocoding 使用说明:
->       * Input: table_ingress_original.csv 里 Latitude列 和 Longitude列 的数据
->       * Input is: Lat/longs (e.g. 53.702245,-2.418301)
->       * Output as: Formatted address
->       * Output as: Formatted address
->       * Language: English
->       * 接着点击 Reverse geocode
->       * 点击 Download 下载处理结果 locations.csv
+>   * 区域形状复杂? 地图看得眼花? 就是太懒? 可以使用 [反向地理编码服务](https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E7%BC%96%E7%A0%81#.E5.8F.8D.E5.90.91.E5.9C.B0.E7.90.86.E7.BC.96.E7.A0.81.E6.9C.8D.E5.8A.A1) 推荐 https://www.doogal.co.uk/BatchReverseGeocoding.php
+>     * 使用说明:
+>       * **Input**: table_ingress_original.csv 里 Latitude列 和 Longitude列 的数据
+>       * **Input is**: Lat/longs (e.g. 53.702245,-2.418301)
+>       * **Output as**: Formatted address
+>       * **Output as**: Formatted address
+>       * **Language**: English
+>       * 接着点击 **Reverse geocode**
+>       * 点击 **Download** 下载处理结果 locations.csv
+>     * 将 locations.csv 合并到 table_ingress_original.csv 里, 搜索地名, 即可迅速清理数据
