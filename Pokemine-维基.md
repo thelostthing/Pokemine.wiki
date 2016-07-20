@@ -63,8 +63,24 @@
 > * 下载([地址1](http://blog.hydjan.com/portalsmap) [地址2](http://www.coolapk.com/apk/com.hydjan.portalsmap))并安装Android应用 Portal Map
 > * 打开 Portal Map, 设置界面 Sign In Ingress, 使用Ingress帐号登录
 >   * **注意!** 使用此类应用违反 [ingress ToS](https://www.ingress.com/terms), 建议Ingress玩家注册个新帐号
->     * 太懒不想注册新帐号, 会被ban吗? 正常使用不会 [参考1](https://www.reddit.com/r/Ingress/comments/4mktz7/can_you_be_banned_for_using_iitc) [参考2](http://iitc.jonatkins.com/?page=faq#ban)
->     * 持有多个帐号同样违反 ingress Tos, 建议新帐号选择同一个阵营 且 仅用于获取portal数据
+>     * 太懒不想注册新帐号, 使用常用帐号登录会被ban吗? 正常使用不会 [参考1](https://www.reddit.com/r/Ingress/comments/4mktz7/can_you_be_banned_for_using_iitc) [参考2](http://iitc.jonatkins.com/?page=faq#ban)
+>     * 持有多个帐号同样违反 ingress Tos, 建议新帐号选择同一阵营 且 仅用于获取portal数据
 >   * 如果制作的地图区域位于中国大陆, 设置界面勾选 Fix Map Drift (China)
 > * 在 Portal Map 主界面, 移动到要制作的地图区域, 刷新获得当前区域所有portal数据
 >   * 刷新太慢? 建议一次只刷新一小块区域
+>   * 区域形状不规则? 首先保证获取当前区域的portal数据, 获取一些其它区域的portal数据没关系, 稍候将清理数据
+> * 将 ingress portal 数据库文件 /sdcard/android/database/ingress.db 拷贝到电脑
+> * [下载](http://sqlitebrowser.org)并安装 DB Browser for SQLite(DB4S)
+> * 使用DB4S打开ingress.db, 导出数据库表ingress至csv文件, 假设为 table_ingress_original.csv
+> * 使用常用办公软件打开 table_ingress_original.csv
+>   * 电脑没有合适的csv处理软件? 推荐使用 [LibreOffice](https://www.libreoffice.org/download/libreoffice-fresh)
+> * 对 table_ingress_original.csv 的 Latitude列 和 Longitude列 分别排序, 行首或行末的数据即为区域边缘的点, 在 Portal Map 主界面搜索 name列 确定位置, 删除区域外的数据, 最后另存为 table_ingress_pure.csv
+>   * 区域形状复杂? 边界看得眼花? 可以使用 [反向地理编码服务](https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%86%E7%BC%96%E7%A0%81#.E5.8F.8D.E5.90.91.E5.9C.B0.E7.90.86.E7.BC.96.E7.A0.81.E6.9C.8D.E5.8A.A1) 推荐 https://www.doogal.co.uk/BatchReverseGeocoding.php
+>     * Batch reverse geocoding 使用说明:
+>       * Input: table_ingress_original.csv 里 Latitude列 和 Longitude列 的数据
+>       * Input is: Lat/longs (e.g. 53.702245,-2.418301)
+>       * Output as: Formatted address
+>       * Output as: Formatted address
+>       * Language: English
+>       * 接着点击 Reverse geocode
+>       * 点击 Download 下载处理结果 locations.csv
