@@ -8,11 +8,11 @@
 >   * 从 [map](https://github.com/thelostthing/Pokemine/tree/master/map) 找到您想查看的区域
 >   * 在浏览器打开 README.md 提供的链接即可
 >
-> * 想在手机上用 GoogleMaps 查看
+> * 想在移动设备上用 GoogleMaps 查看
 >   * 访问https://github.com/thelostthing/Pokemine/issues/1 申请view权限
 >     * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina view
 >     * 担心隐私? 可以注册个新的Google帐号
->   * 手机安装并打开 GoogleMaps, 切换至申请权限的帐号
+>   * 移动设备安装并打开 GoogleMaps, 切换至申请权限的帐号
 >   * 打开 Your Places 功能, 选择 Maps 标签, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图, 选择即可
 
 <br>
@@ -23,7 +23,7 @@
 > * 访问https://github.com/thelostthing/Pokemine/issues/1 申请edit权限
 >   * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina edit
 >   * 担心隐私? 可以注册个新的Google帐号
-> * 手机安装并打开 Google My Maps, 切换至申请权限的帐号
+> * 移动设备安装并打开 Google My Maps, 切换至申请权限的帐号
 > * 打开 Shared with me 功能, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图
 > * 阅读https://support.google.com/mymaps/answer/6344055?hl=zh-Hans 了解如何使用 Google My Maps
 >   * 添加新点时, 只需填写名字(name)并选择正确的图层(Layer)
@@ -51,6 +51,9 @@
 > * 选择左侧图层上方的Share, 在 Sharing Settings 对话框下半部分, 输入Gmail, 选择view或edit权限, 点击Send即可
 >   * Sharing Settings 对话框里的其他配置默认即可, **请勿随意改动**
 >   * **一般授予view权限即可**, 要想授予edit权限, 保证对方**可信且有edit需求**
+>
+> * 没看明白? https://support.google.com/mymaps/answer/3024935?hl=zh-Hans
+> * 想在移动端操作? [在 Google 云端硬盘中管理地图](https://support.google.com/mymaps/answer/6138031?hl=zh-Hans)
 
 <br>
 
@@ -62,7 +65,8 @@
 > 主要步骤:  ① 获取区域内所有 ingress portal 数据; ② 清理, 格式化, 分割 数据; ③ 导入 Google My Maps; ④ 分享至 Pokemine项目.
 
 > 为什么要获取ingress的portal数据? Pokemon GO 的补给站和道馆直接来自ingress的portal, 哪些portal变成道馆得由各地玩家手动添加至Pokemine [参考](https://www.reddit.com/r/pokemongo/comments/4rm9rt)
->
+
+> ***
 > * 下载([地址1](http://blog.hydjan.com/portalsmap) [地址2](http://www.coolapk.com/apk/com.hydjan.portalsmap))并安装Android应用 Portal Map
 > * 打开 Portal Map, 设置界面 Sign In Ingress, 使用Ingress帐号登录
 >   * **注意!** 使用此类应用违反 [ingress ToS](https://www.ingress.com/terms), 建议Ingress玩家注册个新帐号
@@ -73,7 +77,9 @@
 >   * 刷新太慢? 建议一次只刷新一小块区域
 >   * 区域形状不规则? 首先保证获取当前区域的portal数据, 获取一些其它区域的portal数据没关系, 稍候将清理数据
 > * 将 ingress portal 数据库文件 /sdcard/android/database/ingress.db 拷贝到电脑
-> * [下载](http://sqlitebrowser.org)并安装 DB Browser for SQLite(DB4S)
+
+> ***
+> * 电脑[下载](http://sqlitebrowser.org)并安装 DB Browser for SQLite(DB4S)
 > * 使用DB4S打开ingress.db, 导出数据库表ingress至csv文件, 假设为 table_ingress_original.csv
 > * 使用常用办公软件打开 table_ingress_original.csv
 >   * 电脑没有合适的csv处理软件? 推荐使用 [LibreOffice](https://www.libreoffice.org/download/libreoffice-fresh)
@@ -88,3 +94,14 @@
 >       * 接着点击 **Reverse geocode**
 >       * 点击 **Download** 下载处理结果 locations.csv
 >     * 将 locations.csv 合并到 table_ingress_original.csv 里, 搜索地名, 即可迅速清理数据
+
+> ***
+> * 浏览器打开 https://www.google.com/maps/d/ 并登录
+>   *  担心地图分享后泄漏Gmail? 可以注册个新的Google帐号
+> * 点击 **+ CREATE A NEW MAP**
+>   * 建议使用统一的地图命名规范:
+>     * **Map title**: Pokemine@Suzhou-Jiangsu-GreaterChina
+>       * Pokemine@市-省-国, 建议使用无争议的地理名, 方便Pokemine按地理分类
+>         * 如果区域的portal数据超过[10000条上限](https://support.google.com/mymaps/answer/3370982?hl=zh-Hans), 可以分割到不同的 Google My Maps 地图, 命名为: Pokemine@子区域-市-省-国
+>     * **Description**: Unoffical Pokemon GO map
+>       * 可以加上您的社交ID, 结识更多该区域的Pokemine使用者: Unoffical Pokemon GO map. Created by Doge R.R. Martin, Twitter@ohMyCutieImp
