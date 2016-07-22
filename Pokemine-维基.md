@@ -94,6 +94,11 @@
 >       * 接着点击 **Reverse geocode**
 >       * 点击 **Download** 下载处理结果 locations.csv
 >     * 将 locations.csv 合并到 table_ingress_original.csv 里, 搜索地名, 即可迅速清理数据
+> * 删除 table_ingress_pure.csv 里无用的列, 最后另存为 **table_ingress.csv**
+>   * 必须保留的列: _id, name, lat, long
+>     * 如果制作的地图区域位于中国大陆, 必须保留的列: _id, name, lat, long, gcjlat, gcjlong
+>   * 建议保留的列: _id, name, lat, long, gcjlat, gcjlong, image, pid
+>   * 建议增加的列: note
 
 > ***
 > * 浏览器打开 https://www.google.com/maps/d/ 并登录
@@ -101,7 +106,55 @@
 > * 点击 **+ CREATE A NEW MAP**
 >   * 建议使用统一的地图命名规范:
 >     * **Map title**: Pokemine@Suzhou-Jiangsu-GreaterChina
->       * Pokemine@市-省-国, 建议使用无争议的地理名, 方便Pokemine按地理分类
+>       * Pokemine@市-省-国, 建议使用无争议的地理名, 方便Pokemine按地理分类地图
 >         * 如果区域的portal数据超过[10000条上限](https://support.google.com/mymaps/answer/3370982?hl=zh-Hans), 可以分割到不同的 Google My Maps 地图, 命名为: Pokemine@子区域-市-省-国
 >     * **Description**: Unoffical Pokemon GO map
->       * 可以加上您的社交ID, 结识更多该区域的Pokemine使用者: Unoffical Pokemon GO map. Created by Doge R.R. Martin, Twitter@ohMyCutieImp
+>       * 可以附上您的社交ID, 结识更多该区域的Pokemine使用者: Unoffical Pokemon GO map. Created by Doge R.R. Martin, Twitter@ohMyCutieImp
+> * 点击 **Add layer**
+>   * 建议使用统一的图层命名规范:
+>     * **补给站**: Pokestops@Suzhou
+>       * Pokestops@市 或 Pokestops@子区域 , 使用地图命名里的最小地理区域
+>     * **道馆**: Gyms@Suzhou
+>       * Gyms@市 或 Gyms@子区域 , 使用地图命名里的最小地理区域
+> * 新的 Pokestops@.. 图层 点击**Import**
+>   * 导入 **table_ingress.csv**
+>     * 纬度: lat; 经度: long; title for the placemarks: name
+>       * 如果制作的地图区域位于中国大陆, 纬度: gcjlat; 经度: gcjlong
+>     * 如果图层的portal数据超过[2000条上限](https://support.google.com/mymaps/answer/3370982?hl=zh-Hans), 可以把 **table_ingress.csv** 分割到不同的csv, 分别导入各自的图层
+>       * 不需要分割太细, 防止超出图层数量限制, 每个图层在考虑地理范围后, 尽量含1000条以上的数据
+>       * 如果按子区域分割, 建议的图层命名规范:
+>         * Pokestops@Kunshan-Suzhou
+>           * Pokestops@子区域-地图命名里的最小地理区域
+>       * 如果按东南西北分割, 建议的图层命名规范:
+>         * Pokestops@Suzhou.north
+>           * Pokestops@地图命名里的最小地理区域.方位
+>       * 或者:
+>         * Pokestops@Kunshan.north-Suzhou
+>           * Pokestops@子区域.方位-地图命名里的最小地理区域
+>     * **table_ingress.csv** 或 其分割文件 导入后, 鼠标悬停图层里的 **All items**, 点击右边出现的图标, 编辑样式
+>       * 建议的Pokestops图层样式规范:
+>         * **Color**: 蓝色 RGB(11, 169, 204)
+>         * **Icon shape**: 圆形
+> * 新的 Gyms@.. 图层 点击**Import**
+>   * **table_ingress.csv** 只保留道馆的数据, 然后导入
+>     * 不知道哪些数据是道馆? 保留任意一条数据, 然后导入
+>       * 必须导入数据, 用来维持图层的数据结构
+>     * 道馆相对较少, 一般一个图层足够, 如果数量超出图层限制, 建议的图层命名规范 参考 补给站的图层命名规范
+>     * 导入数据后, 鼠标悬停图层里的 **All items**, 点击右边出现的图标, 编辑样式
+>       * 建议的Gyms图层样式规范:
+>         * **Color**: 白色 RGB(255, 255, 255)
+>         * **Icon shape**: 地图标记 (默认图标)
+> * 在图层列表里, 鼠标长按图层名可拖拽图层, 改变层级, 将Gyms图层拖拽到图层列表底部
+>   * 图层列表里, 越靠后, 层级越高
+> * 接下来点 **Share** 设置分享
+>   * **Anyone who has the link can view** 右边点 **Change...**
+>     * 推荐选择 **On - Anyone with the link**
+>     * **Access** 推荐选择 **Can view**
+>   * 不推荐勾选 **Prevent editors from changing access and adding new people**
+
+> ***
+> * 终于做完了这个区域的基础地图, 您可以自用, 或者分享给我们, 让所有Pokemine使用者来完善地图
+>   * 在https://github.com/thelostthing/Pokemine/issues/3 告诉我们, 建议格式:
+>     * Pokemine@Suzhou-Jiangsu-GreaterChina https://drive.google.com/open?id=1H-d9GXlf7ZAKYGPDeT_DkIKFjkg&usp=sharing
+>   * 或者clone项目, 仿照 map/GreaterChina/Jiangsu/Suzhou/README.md 添加地图, 然后 [Request pull](https://github.com/thelostthing/Pokemine/pulls)
+>     * [Using pull requests](https://help.github.com/articles/using-pull-requests)
