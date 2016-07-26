@@ -1,5 +1,5 @@
-## 欢迎使用**Pokemine**!
-> 借助于世界上应用最广泛的地图平台, 为您提供前所未有的使用体验, 带您脱离苦海, 重见小精灵.
+## Welcome to **Pokemine**!
+> Based on the most popular map service platform of the world, Bring you unprecedented experience, Save you from sea of bitterness, Resee cutie Pokémon.
 
 ### Q: 快! 告诉我怎么用, 找不到小精灵我要死了... 没有精灵球我要... 找不到道馆...
 
