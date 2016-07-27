@@ -1,19 +1,19 @@
 ## Welcome to **Pokemine**!
-> Based on the most popular map service platform of the world, Bring you unprecedented experience, Save you from sea of bitterness, Resee cutie Pokémon.
+> Based on the most popular map service of the world, Bring you unprecedented experience, Save you from sea of bitterness, Remeet kawayi Pokémon.
 
-### Q: 快! 告诉我怎么用, 找不到小精灵我要死了... 没有精灵球我要... 找不到道馆...
+### Q: Finally! Tell me how to use it! Couldn't found Pokémon I will die... Run out of Poké Ball... No gyms nearby...
 
 ### A:
-> * 只是看看网页版 (需大量流量, 移动设备慎用)
->   * 从 [map](https://github.com/thelostthing/Pokemine/tree/master/map) 找到您想查看的区域
->   * 在浏览器打开 README.md 提供的链接即可
+> * View in browser (Caution for mobile devices: need lots of cellular data)
+>   * Find area you wanna view from [map](https://github.com/thelostthing/Pokemine/tree/master/map)
+>   * Open url provided by README.md
 >
-> * 想在移动设备上用 GoogleMaps 查看
->   * 访问https://github.com/thelostthing/Pokemine/issues/1 申请view权限
->     * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina view
->     * 担心隐私? 可以注册个新的Google帐号
->   * 移动设备安装并打开 GoogleMaps, 切换至申请权限的帐号
->   * 打开 Your Places 功能, 选择 Maps 标签, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图, 选择即可
+> * View in GoogleMaps with mobile devices
+>   * Apply for view permission: https://github.com/thelostthing/Pokemine/issues/1
+>     * For example: mike@gmail.com Suzhou-Jiangsu-GreaterChina view
+>     * Worry about privacy? Create a new Google account is fine
+>   * Install and open GoogleMaps, login with the Gmail you applied for permission
+>   * Open **Your Places**, choose **Maps** tab, you will find map named like **Pokemine@..** , choose it
 
 <br>
 
@@ -22,7 +22,7 @@
 ### A:
 > * 访问https://github.com/thelostthing/Pokemine/issues/1 申请edit权限
 >   * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina edit
->   * 担心隐私? 可以注册个新的Google帐号
+>   * Worry about privacy? Create a new Google account is fine
 > * 移动设备安装并打开 Google My Maps, 切换至申请权限的帐号
 > * 打开 Shared with me 功能, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图
 > * 阅读https://support.google.com/mymaps/answer/6344055?hl=zh-Hans 了解如何使用 Google My Maps
@@ -102,7 +102,7 @@
 
 > ***
 > * 浏览器打开 https://www.google.com/maps/d/ 并登录
->   *  担心地图分享后泄漏Gmail? 可以注册个新的Google帐号
+>   *  担心地图分享后泄漏Gmail? Create a new Google account is fine
 > * 点击 **+ CREATE A NEW MAP**
 >   * 建议使用统一的地图命名规范:
 >     * **Map title**: Pokemine@Suzhou-Jiangsu-GreaterChina
