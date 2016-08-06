@@ -17,25 +17,25 @@
 
 <br>
 
-### Q: 我发现了地图上没有的 补给站/道馆, 怎样添加到地图上, 让大家都能看到 (我想修改地图上的某个点/我想删除地图上多余的点)
+### Q: I found a new pokestop/gym, how can I add it to Pokemine map? (Or modify/delete a map point)
 
 ### A:
-> * 访问https://github.com/thelostthing/Pokemine/issues/1 申请edit权限
->   * 例如: mike@gmail.com Suzhou-Jiangsu-GreaterChina edit
+> * Open https://github.com/thelostthing/Pokemine/issues/1 , apply for edit permission
+>   * For example: mike@gmail.com Suzhou-Jiangsu-GreaterChina edit
 >   * Worry about privacy? Create a new Google account is fine
-> * 移动设备安装并打开 Google My Maps, 切换至申请权限的帐号
-> * 打开 Shared with me 功能, 如果权限申请通过, 会看到 Pokemine@.. 字样的地图
-> * 阅读https://support.google.com/mymaps/answer/6344055?hl=zh-Hans 了解如何使用 Google My Maps
->   * 添加新点时, 只需填写名字(name)并选择正确的图层(Layer)
->     * 道馆选择 Gyms@.. 图层
->     * 补给站选择 Pokestops@.. 图层
->       * 如果发现多个 Pokestops@.. 图层, 没关系, 返回主界面, 点击底部, 一个个单选图层, 确定要添加的补给站位置的所属图层, 重新添加补给站, 选择那个图层
->         * 这是由于https://support.google.com/mymaps/answer/3370982?hl=zh-Hans 如果某个区域补给站数量超出限制, 则需要按子区域来划分图层
->   * 请勿随意修改地图的其他信息, 比如 删除 地图/图层, 修改 地图/图层 名字信息, 等等.
+> * Install and open Google My Maps, login with the Gmail you applied for permission
+> * Open **Shared with me**, you will find map named like **Pokemine@..** , choose it
+> * Read https://support.google.com/mymaps/answer/6344055 to learn how to use Google My Maps
+>   * When adding new map point, input point's **name** and choose right **Layer**
+>     * For gym point, choose Gyms@.. layer
+>     * For pokestop point, choose Pokestops@.. layer
+>       * If you found many Pokestops@.. layers, it's ok, return to My Maps home screen, try layer one by one from bottom until find the right layer where current point belongs to, then re-add the pokestop, choose that layer
+>         * Due to https://support.google.com/mymaps/answer/3370982 , if pokestops of an area beyond the limits, we need to split them into different layers by sub-area
+>   * Please DO NOT modify other information of Pokemine map, for example: delete map/layers, modify map/layers name, etc.
 
 <br>
 
-### Q: 我想申请添加某个区域
+### Q: I want to apply for add an new area
 
 ### A:
 > https://github.com/thelostthing/Pokemine/issues/2
