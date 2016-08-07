@@ -42,18 +42,18 @@
 
 <br>
 
-### Q: 拿到某个区域地图的edit权限后, 我可以把地图分享给其他玩家吗
+### Q: Can I share Pokemine map with my friends if I have edit permission?
 
 ### A:
-> 当然可以!
-> * 浏览器打开https://www.google.com/maps/d/ 使用申请权限的帐号登录
-> * 在 SHARED 标签下找到并打开地图
-> * 选择左侧图层上方的Share, 在 Sharing Settings 对话框下半部分, 输入Gmail, 选择view或edit权限, 点击Send即可
->   * Sharing Settings 对话框里的其他配置默认即可, **请勿随意改动**
->   * **一般授予view权限即可**, 要想授予edit权限, 保证对方**可信且有edit需求**
+> Of course!
+> * Open https://www.google.com/maps/d/ , login with the Gmail you applied for permission
+> * Find and open Pokemine map under tab **SHARED**
+> * On the top of the left bar, click **Share**, on the bottom of **Sharing Settings**, enter your friend's Gmail, choose permission view or edit, then click **Send**
+>   * Please **DO NOT** modify other information of **Sharing Settings**
+>   * **recommend permission view**, if your friend want permission edit, make sure your friend is **credible and need it**
 >
-> * 没看明白? https://support.google.com/mymaps/answer/3024935?hl=zh-Hans
-> * 想在移动端操作? [在 Google 云端硬盘中管理地图](https://support.google.com/mymaps/answer/6138031?hl=zh-Hans)
+> * Too complex to understand? https://support.google.com/mymaps/answer/3024935
+> * Want to authorize by mobile devices? [Manage your maps in Google Drive](https://support.google.com/mymaps/answer/6138031)
 
 <br>
 
